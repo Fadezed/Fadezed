@@ -12,6 +12,7 @@
 
 - [PlayWithKids](https://playwithkids.fun) — little puzzle games for parents and kids
 - [PayHourCalc](https://payhourcalc.com) — free work hours and pay calculators
+- [YardCalculatorPro](https://yardcalculatorpro.com) — concrete, gravel, mulch and other yard material calculators
 
 ### 📚 Notes
 
