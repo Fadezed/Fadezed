@@ -13,6 +13,7 @@
 - [PlayWithKids](https://playwithkids.fun) — little puzzle games for parents and kids
 - [PayHourCalc](https://payhourcalc.com) — free work hours and pay calculators
 - [YardCalculatorPro](https://yardcalculatorpro.com) — concrete, gravel, mulch and other yard material calculators
+- [SerialToAge](https://serialtoage.com) — how old a water heater, AC or appliance is, from its serial number
 
 ### 📚 Notes
 
