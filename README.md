@@ -14,6 +14,7 @@
 - [PayHourCalc](https://payhourcalc.com) — free work hours and pay calculators
 - [YardCalculatorPro](https://yardcalculatorpro.com) — concrete, gravel, mulch and other yard material calculators
 - [SerialToAge](https://serialtoage.com) — how old a water heater, AC or appliance is, from its serial number
+- [PlaceAnswers](https://placeanswers.com) — the county, state and time zone you are in, worked out in your browser
 - [Wallpaper Grove](https://wallpapergrove.com) — free wallpapers for phone and desktop, starting with Bible verses
 
 ### 📚 Notes
