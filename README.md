@@ -2,20 +2,10 @@
 <h3 align="center">A Javaer building small products from ShangHai, China</h3>
 
 <p align="center">
-<a href="https://www.fadezed.com"><img src="https://img.shields.io/badge/Website-fadezed.com-c2522d?style=flat" alt="fadezed.com"/></a>
 <a href="https://x.com/FadeZed"><img src="https://img.shields.io/badge/X-%40FadeZed-000?style=flat&logo=x&logoColor=white" alt="X"/></a>
 <a href="mailto:zed@fadezed.com"><img src="https://img.shields.io/badge/Email-zed%40fadezed.com-555?style=flat&logo=maildotru&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=Fadezed&label=Profile%20views&color=3399FF&style=flat" alt="Fadezed"/>
 </p>
-
-### 🚀 Side projects
-
-- [PlayWithKids](https://playwithkids.fun) — little puzzle games for parents and kids
-- [PayHourCalc](https://payhourcalc.com) — free work hours and pay calculators
-- [YardCalculatorPro](https://yardcalculatorpro.com) — concrete, gravel, mulch and other yard material calculators
-- [SerialToAge](https://serialtoage.com) — how old a water heater, AC or appliance is, from its serial number
-- [PlaceAnswers](https://placeanswers.com) — the county, state and time zone you are in, worked out in your browser
-- [Wallpaper Grove](https://wallpapergrove.com) — free wallpapers for phone and desktop, starting with Bible verses
 
 ### 📚 Notes
 
