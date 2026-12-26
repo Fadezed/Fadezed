@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm zed</h1>
-<h3 align="center">A Javaer building small products from ShangHai, China</h3>
+<h3 align="center">A programmer building small products from ShangHai, China</h3>
 
 <p align="center">
 <a href="https://x.com/FadeZed"><img src="https://img.shields.io/badge/X-%40FadeZed-000?style=flat&logo=x&logoColor=white" alt="X"/></a>
