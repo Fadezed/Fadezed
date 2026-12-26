@@ -9,8 +9,8 @@
 
 ### 🔭 Open source
 
-- [agent-quota](https://github.com/Fadezed/agent-quota) — How much of every AI coding plan is used, at the bottom of Claude Code, Codex and Antigravity · 终端底部看各家 AI 编程套餐用了多少
-- [tab-roost](https://github.com/Fadezed/tab-roost) — Chrome extension that keeps one tab per page and groups tabs by site · 同一个页面不重复打开，标签按网站自动归组
+- [agent-quota](https://github.com/Fadezed/agent-quota) — 终端底部看各家 AI 编程额度用了多少
+- [tab-roost](https://github.com/Fadezed/tab-roost) — Chrome 标签页不重复打开、自动归组
 
 ### 📚 Notes
 
@@ -19,11 +19,7 @@
 
 ### 🛠 Languages and Tools
 
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="spring" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/>
-</p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,redis,mongodb,sqlite,python,bash,ts,nodejs,react,nextjs,astro,tailwind,vite,docker,nginx,cloudflare&perline=10&theme=dark">
+<img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,redis,mongodb,sqlite,python,bash,ts,nodejs,react,nextjs,astro,tailwind,vite,docker,nginx,cloudflare&perline=10&theme=light" alt="Java, Spring, Maven, MySQL, PostgreSQL, Redis, MongoDB, SQLite, Python, Bash, TypeScript, Node.js, React, Next.js, Astro, Tailwind CSS, Vite, Docker, Nginx, Cloudflare" width="560">
+</picture>
