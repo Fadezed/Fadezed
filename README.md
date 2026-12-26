@@ -20,6 +20,6 @@
 ### 🛠 Languages and Tools
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,redis,mongodb,sqlite,python,bash,ts,nodejs,react,nextjs,astro,tailwind,vite,docker,nginx,cloudflare&perline=10&theme=dark">
+<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmaven%2Cmysql%2Cpostgres%2Credis%2Cmongodb%2Csqlite%2Cpython%2Cbash%2Cts%2Cnodejs%2Creact%2Cnextjs%2Castro%2Ctailwind%2Cvite%2Cdocker%2Cnginx%2Ccloudflare&perline=10&theme=dark">
 <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,redis,mongodb,sqlite,python,bash,ts,nodejs,react,nextjs,astro,tailwind,vite,docker,nginx,cloudflare&perline=10&theme=light" alt="Java, Spring, Maven, MySQL, PostgreSQL, Redis, MongoDB, SQLite, Python, Bash, TypeScript, Node.js, React, Next.js, Astro, Tailwind CSS, Vite, Docker, Nginx, Cloudflare" width="560">
 </picture>
