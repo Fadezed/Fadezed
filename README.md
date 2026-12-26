@@ -7,6 +7,10 @@
 <img src="https://komarev.com/ghpvc/?username=Fadezed&label=Profile%20views&color=3399FF&style=flat" alt="Fadezed"/>
 </p>
 
+### 🔭 Open source
+
+- [agent-quota](https://github.com/Fadezed/agent-quota) — How much of every AI coding plan is used, at the bottom of Claude Code, Codex and Antigravity · 终端底部看各家 AI 编程套餐用了多少
+
 ### 📚 Notes
 
 - [concurrency](https://github.com/Fadezed/concurrency) — Java 并发编程知识梳理以及常见处理模式
