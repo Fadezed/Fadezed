@@ -10,6 +10,7 @@
 ### 🔭 Open source
 
 - [agent-quota](https://github.com/Fadezed/agent-quota) — How much of every AI coding plan is used, at the bottom of Claude Code, Codex and Antigravity · 终端底部看各家 AI 编程套餐用了多少
+- [tab-roost](https://github.com/Fadezed/tab-roost) — Chrome extension that keeps one tab per page and groups tabs by site · 同一个页面不重复打开，标签按网站自动归组
 
 ### 📚 Notes
 
