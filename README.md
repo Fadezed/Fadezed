@@ -11,6 +11,7 @@
 
 - [agent-quota](https://github.com/Fadezed/agent-quota) — 终端底部看各家 AI 编程额度用了多少
 - [tab-roost](https://github.com/Fadezed/tab-roost) — Chrome 标签页不重复打开、自动归组
+- [keyboard-shortcuts](https://github.com/Fadezed/keyboard-shortcuts) — 识别外接键盘，查背光、蓝牙这些 Fn 组合键
 
 ### 📚 Notes
 
